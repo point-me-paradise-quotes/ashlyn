@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head>
-<!--PMTP_FRESH--><meta name="pmtp-build" content="mxs5o5pi11lozw"><script>(function(){var V="mxs5o5pi11lozw",N="pmtp-"+"build",last=0;var RX=new RegExp("<meta name=\""+N+"\" content=\"([^\"]+)\"");function read(r){if(!r.ok)return"";if(!r.body||!r.body.getReader||!window.TextDecoder)return r.text();var rd=r.body.getReader(),dec=new TextDecoder(),buf="";function pump(){return rd.read().then(function(x){if(x.done)return buf;buf+=dec.decode(x.value,{stream:true});if(RX.test(buf)||buf.length>65536){try{rd.cancel()}catch(e){}return buf}return pump()})}return pump()}function go(v){var q=new URLSearchParams(location.search),t=q.get("pv")===v?(+q.get("pt")||1):0;if(t>=3)return;q.set("pv",v);q.set("pt",String(t+1));location.replace(location.pathname+"?"+q.toString()+location.hash)}function check(){var n=Date.now();if(n-last<60000||!window.fetch)return;last=n;fetch(location.pathname+"?pmtpcheck="+n,{cache:"no-store"}).then(read).then(function(t){var m=RX.exec(t||"");if(m&&m[1]!==V)go(m[1])}).catch(function(){})}if(document.readyState==="complete")setTimeout(check,1500);else addEventListener("load",function(){setTimeout(check,1500)});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")check()});})();</script><!--/PMTP_FRESH-->
+<!--PMTP_FRESH--><meta name="pmtp-build" content="mxs6875mdk4k68"><script>(function(){var V="mxs6875mdk4k68",N="pmtp-"+"build",last=0;var RX=new RegExp("<meta name=\""+N+"\" content=\"([^\"]+)\"");function read(r){if(!r.ok)return"";if(!r.body||!r.body.getReader||!window.TextDecoder)return r.text();var rd=r.body.getReader(),dec=new TextDecoder(),buf="";function pump(){return rd.read().then(function(x){if(x.done)return buf;buf+=dec.decode(x.value,{stream:true});if(RX.test(buf)||buf.length>65536){try{rd.cancel()}catch(e){}return buf}return pump()})}return pump()}function go(v){var q=new URLSearchParams(location.search),t=q.get("pv")===v?(+q.get("pt")||1):0;if(t>=3)return;q.set("pv",v);q.set("pt",String(t+1));location.replace(location.pathname+"?"+q.toString()+location.hash)}function check(){var n=Date.now();if(n-last<60000||!window.fetch)return;last=n;fetch(location.pathname+"?pmtpcheck="+n,{cache:"no-store"}).then(read).then(function(t){var m=RX.exec(t||"");if(m&&m[1]!==V)go(m[1])}).catch(function(){})}if(document.readyState==="complete")setTimeout(check,1500);else addEventListener("load",function(){setTimeout(check,1500)});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")check()});})();</script><!--/PMTP_FRESH-->
 <meta name="googlebot" content="noindex, nofollow, noarchive, noimageindex">
 <meta name="bingbot" content="noindex, nofollow, noarchive, noimageindex">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -94,6 +94,16 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
   .gal-strip{flex-wrap:wrap;overflow:visible}.gal-strip img{height:80px}
   details.more summary::before{content:''}
 }
+.pick{display:inline-block;margin-top:6px;background:#fff;color:var(--teal-d);border:1.5px solid var(--aqua);border-radius:999px;padding:5px 14px;font:700 .8rem Mulish,sans-serif;cursor:pointer;white-space:nowrap}
+.pick.on{background:var(--teal-p);border-color:var(--teal-d)}
+.picknote{background:var(--teal-p);border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:.95rem}
+.pkgbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:1.5px solid var(--aqua);border-radius:999px;padding:8px 8px 8px 18px;box-shadow:0 6px 20px rgba(0,0,0,.14);max-width:620px;margin:0 auto}
+.pkgbar[hidden]{display:none}
+.pkgbar strong{color:var(--teal-d);font-size:1.1rem}
+.pkgbar a{background:var(--teal-d);color:#fff;text-decoration:none;border-radius:999px;padding:9px 16px;font-weight:700;font-size:.9rem;white-space:nowrap}
+body.hasbar .toolbar{bottom:76px}
+@media(max-width:600px){table.tickets td .pick{margin-left:auto}}
+@media print{.pick,.pkgbar,.picknote{display:none!important}}
 </style>
 </head>
 <body>
@@ -113,7 +123,7 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
   <section class="card pad">
     <h2>Welcome to Your Planning Experience</h2>
     <div class="rich"><p>Welcome. From here on out, your Walt Disney World vacation is no longer a puzzle you have to solve on your own. This proposal is the foundation of a thoughtfully planned experience built around <em>your</em> travel style, priorities, and pace. Disney can feel overwhelming when you’re trying to juggle resorts, tickets, dining, ride access, and timing—but that’s exactly where we come in. Our role is to guide the process, protect your time, and turn complexity into clarity so you can focus on anticipation, not logistics. This proposal reflects the strategy behind your trip and sets the stage for everything that follows—calm, intentional, and designed to feel magical rather than rushed.</p></div>
-    <p class="agent-letter">Live Walt Disney World rates checked Dec 17, 2026 for Nov 29–Dec 5, 2027 (3 adults, kids ages 3 &amp; 6). No public Disney promos have been released for Nov–Dec 2027 yet — if Disney drops a discount later, we can apply it to your booking! Packages require a $200 deposit with final payment due Oct 30, 2027 (free cancellation 30+ days prior). Room-only cancels free until Nov 21, 2027. Resort totals include estimated 13.5% tax (All-Star Music verified in cart).</p>
+    <p class="agent-letter">Live Walt Disney World rates checked Dec 17, 2026 for Nov 29–Dec 5, 2027 (3 adults, kids ages 3 &amp; 6). No public Disney promos have been released for Nov–Dec 2027 yet — if Disney drops a discount later, we can apply it to your booking! Packages: $200 deposit, final payment due Oct 30, 2027 (30 days out); full refund 30+ days out ($200 fee if cancelled 2–29 days out). Room-only: free cancellation until Nov 21, 2027. Resort totals include estimated 13.5% tax (All-Star Music verified in cart).</p>
     <div class="sign">— Ashlyn Wallace</div>
   </section>
 
@@ -143,7 +153,9 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
 <p>You focus on the magic. We'll handle everything else.</p>
 <p><strong>That's what we do. That's why you hired us.</strong></p></div></details></section>
 
-  <h2 style="margin:28px 0 12px">Your Resort Options</h2><section class="card resort">
+  <h2 style="margin:28px 0 12px">Your Resort Options</h2>
+  <p class="picknote">Tap <b>Choose</b> on the room, tickets and extras you like as you read. Your picks add up in <a href="#build">the order form at the bottom</a>, ready to send to Ashlyn.</p>
+  <section class="card resort">
       <div class="gal">
     <img class="gal-hero" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/all-star-music-00.webp" alt="Disney's All-Star Music Resort">
     <div class="gal-strip"><img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/all-star-music-01.webp" alt="Disney's All-Star Music Resort"><img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/all-star-music-02.webp" alt="Disney's All-Star Music Resort"><img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/all-star-music-03.webp" alt="Disney's All-Star Music Resort"><img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/all-star-music-04.webp" alt="Disney's All-Star Music Resort"><img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/all-star-music-05.webp" alt="Disney's All-Star Music Resort"><img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/all-star-music-06.webp" alt="Disney's All-Star Music Resort"><img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/all-star-music-07.webp" alt="Disney's All-Star Music Resort"><img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/all-star-music-08.webp" alt="Disney's All-Star Music Resort"><img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/all-star-music-09.webp" alt="Disney's All-Star Music Resort"></div>
@@ -153,8 +165,9 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
         <h3>Disney's All-Star Music Resort</h3>
         <p class="tag">The Chill Middle Child That Secretly Has the Best Deal</p>
         <table class="prices"><thead><tr><th>Room</th><th>6 nights</th></tr></thead><tbody>
-          <tr><td>Family Suite (sleeps 6)<div class="note">$3,150.00 pre-tax; $595.88/night avg incl. tax</div></td><td class="amt">$3,575.26</td></tr>
+          <tr><td>Family Suite (sleeps 6)<div class="note">$3,150.00 pre-tax; $595.88/night avg incl. tax</div></td><td class="amt">$3,575.26<button type="button" class="pick" data-pick="r0_0">Choose</button></td></tr>
         </tbody></table>
+        
         
         <div class="vids">
     <button type="button" class="vid" data-yt="E63wZcIv_Yc" aria-label="Play video">
@@ -209,8 +222,9 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
         <h3>Disney's Port Orleans – Riverside</h3>
         <p class="tag">The Resort That Forgot It's Supposed to Be Just a Hotel</p>
         <table class="prices"><thead><tr><th>Room</th><th>6 nights</th></tr></thead><tbody>
-          <tr><td>Standard Location 5th Sleeper (Alligator Bayou)<div class="note">est. incl. tax; $2,710.00 pre-tax; $512.64/night avg incl. tax</div></td><td class="amt">$3,075.85</td></tr>
+          <tr><td>Standard Location 5th Sleeper (Alligator Bayou)<div class="note">est. incl. tax; $2,710.00 pre-tax; $512.64/night avg incl. tax</div></td><td class="amt">$3,075.85<button type="button" class="pick" data-pick="r1_0">Choose</button></td></tr>
         </tbody></table>
+        
         
         
         <details class="more"><summary>Read our honest take on Port Orleans – Riverside</summary><div class="rich"><p><strong>The Vibe:</strong><br>Port Orleans – Riverside is one of Disney's <strong>most immersive resorts</strong>, and it's not shy about it. Inspired by the Louisiana bayou and stately Southern mansions, this Moderate resort feels less like a place to sleep and more like <strong>a slow stroll through a storybook version of the Deep South</strong>—Spanish moss, winding river paths, rocking chair porches, and vibes so Southern you half-expect someone to offer you sweet tea.</p>
@@ -257,8 +271,9 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
         <h3>Disney's Caribbean Beach Resort</h3>
         <p class="tag">The Laid-Back Overachiever That's Secretly a Transportation Genius</p>
         <table class="prices"><thead><tr><th>Room</th><th>6 nights</th></tr></thead><tbody>
-          <tr><td>Standard Location (5th Sleeper, 2 queens + child pull-down)<div class="note">est. incl. tax; $2,490.00 pre-tax; $471.03/night avg incl. tax</div></td><td class="amt">$2,826.15</td></tr>
+          <tr><td>Standard Location (5th Sleeper, 2 queens + child pull-down)<div class="note">est. incl. tax; $2,490.00 pre-tax; $471.03/night avg incl. tax</div></td><td class="amt">$2,826.15<button type="button" class="pick" data-pick="r2_0">Choose</button></td></tr>
         </tbody></table>
+        
         
         <div class="vids">
     <button type="button" class="vid" data-yt="wlvrL4MfwOg" aria-label="Play video">
@@ -324,8 +339,9 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
         <h3>Disney's Contemporary Resort</h3>
         <p class="tag">The &quot;We're Back at the Room Already?&quot; Power Move</p>
         <table class="prices"><thead><tr><th>Room</th><th>6 nights</th></tr></thead><tbody>
-          <tr><td>Garden Wing Resort View (2 queens + day bed, sleeps 5)<div class="note">est. incl. tax; $5,103.00 pre-tax; $965.32/night avg incl. tax</div></td><td class="amt">$5,791.91</td></tr>
+          <tr><td>Garden Wing Resort View (2 queens + day bed, sleeps 5)<div class="note">est. incl. tax; $5,103.00 pre-tax; $965.32/night avg incl. tax</div></td><td class="amt">$5,791.91<button type="button" class="pick" data-pick="r3_0">Choose</button></td></tr>
         </tbody></table>
+        
         
         <div class="vids">
     <button type="button" class="vid" data-yt="Fwz337GikMc" aria-label="Play video">
@@ -356,8 +372,9 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
         <h3>Disney's Art of Animation Resort</h3>
         <p class="tag">The Value Resort That Forgot It's Supposed to Be Humble</p>
         <table class="prices"><thead><tr><th>Room</th><th>6 nights</th></tr></thead><tbody>
-          <tr><td>Family Suite (sleeps 6)<div class="note">est. incl. tax; $3,916.00 pre-tax; $740.78/night avg incl. tax</div></td><td class="amt">$4,444.66</td></tr>
+          <tr><td>Family Suite (sleeps 6)<div class="note">est. incl. tax; $3,916.00 pre-tax; $740.78/night avg incl. tax</div></td><td class="amt">$4,444.66<button type="button" class="pick" data-pick="r4_0">Choose</button></td></tr>
         </tbody></table>
+        
         
         <div class="vids">
     <button type="button" class="vid" data-yt="zTJc3A8vOmk" aria-label="Play video">
@@ -419,8 +436,9 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
         <h3>Disney's Wilderness Lodge</h3>
         <p class="tag">The Pacific Northwest Decided to Vacation in Florida (And We're Not Mad About It)</p>
         <table class="prices"><thead><tr><th>Room</th><th>6 nights</th></tr></thead><tbody>
-          <tr><td>Deluxe Room - Club Level Access (2 queens + queen sleeper sofa, sleeps 6)<div class="note">est. incl. tax; $9,510.00 pre-tax; $1,798.98/night avg incl. tax; Club Level (only room fitting 5 available — Boulder Ridge &amp; Copper Creek Villas unavailable)</div></td><td class="amt">$10,793.85</td></tr>
+          <tr><td>Deluxe Room - Club Level Access (2 queens + queen sleeper sofa, sleeps 6)<div class="note">est. incl. tax; $9,510.00 pre-tax; $1,798.98/night avg incl. tax; Club Level (only room fitting 5 available — Boulder Ridge &amp; Copper Creek Villas unavailable)</div></td><td class="amt">$10,793.85<button type="button" class="pick" data-pick="r5_0">Choose</button></td></tr>
         </tbody></table>
+        
         
         <div class="vids">
     <button type="button" class="vid" data-yt="LDpOFgUdn_c" aria-label="Play video">
@@ -442,9 +460,10 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
         <div class="tier">deluxe resort</div>
         <h3>Disney's Animal Kingdom Lodge</h3>
         <p class="tag">The &quot;Wait, How Is This Even in Florida?&quot; Resort</p>
-        <table class="prices"><thead><tr><th>Room</th><th>6 nights</th></tr></thead><tbody>
-          <tr><td>2 Standard Rooms – Resort View (2 Queens each)<div class="note">2 standard rooms (connecting/adjoining request, 2 queens each), est. incl. tax ($7,934.00 pre-tax; $1,500.85/night avg for both rooms). 2 Savanna View rooms also available for ~$12,219.41 incl. tax.</div></td><td class="amt">$9,005.09</td></tr>
+        <table class="prices"><thead><tr><th>Room</th><th>2 rooms · 6 nights</th></tr></thead><tbody>
+          <tr><td>Standard Room – Resort View (2 Queens)<div class="note">2 rooms total $9,005.09 incl. tax ($7,934.00 pre-tax; $1,500.85/night avg for both rooms); connecting/adjoining request. 2 Savanna View rooms ~$12,219.41 incl. tax.</div></td><td class="amt">$9,005.09<div class="note">Room 1 $4,502.54 · Room 2 $4,502.55</div><button type="button" class="pick" data-pick="r6_0">Choose</button></td></tr>
         </tbody></table>
+        <p class="note">Your party needs two rooms here, and the price above covers both: Room 1: 2 adults, 1 child (age 6) · Room 2: 1 adult, 1 child (age 3).</p>
         
         <div class="vids">
     <button type="button" class="vid" data-yt="1GHDQvGzyFA" aria-label="Play video">
@@ -508,12 +527,12 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
     <p class="lead">Every ticket length below is priced for your whole party. Park Hopper and Park Hopper Plus are add-ons to the base ticket.</p>
     <div class="scroll"><table class="prices tickets"><thead><tr><th>Ticket</th><th>Base<br><small>1 park per day</small></th><th>+ Park Hopper</th><th>+ Park Hopper Plus</th></tr></thead><tbody>
       <tr><td><strong>5-Day Ticket</strong><div class="note">Valid any 5 days Nov 29–Dec 6, 2027 (3 adults + 2 kids ages 3 &amp; 6, incl. tax). Package tickets ~$9 more.</div></td>
-        <td class="amt" data-l="Base · 1 park per day">$4,012.81</td>
-        <td class="amt" data-l="+ Park Hopper">$4,571.94<div class="note">add-on $559.13</div></td>
-        <td class="amt" data-l="+ Park Hopper Plus">$4,665.14<div class="note">add-on $652.33</div></td></tr><tr><td><strong>4-Day Ticket</strong><div class="note">Valid any 4 days Nov 29–Dec 5, 2027 (Hopper Plus through Dec 6, 2027) (3 adults + 2 kids ages 3 &amp; 6, incl. tax).</div></td>
-        <td class="amt" data-l="Base · 1 park per day">$3,720.13</td>
-        <td class="amt" data-l="+ Park Hopper">$4,279.28<div class="note">add-on $559.15</div></td>
-        <td class="amt" data-l="+ Park Hopper Plus">$4,372.46<div class="note">add-on $652.33</div></td></tr>
+        <td class="amt" data-l="Base · 1 park per day">$4,012.81<button type="button" class="pick" data-pick="t0b">Choose</button></td>
+        <td class="amt" data-l="+ Park Hopper">$4,571.94<div class="note">add-on $559.13</div><button type="button" class="pick" data-pick="t0h">Choose</button></td>
+        <td class="amt" data-l="+ Park Hopper Plus">$4,665.14<div class="note">add-on $652.33</div><button type="button" class="pick" data-pick="t0p">Choose</button></td></tr><tr><td><strong>4-Day Ticket</strong><div class="note">Valid any 4 days Nov 29–Dec 5, 2027 (Hopper Plus through Dec 6, 2027) (3 adults + 2 kids ages 3 &amp; 6, incl. tax).</div></td>
+        <td class="amt" data-l="Base · 1 park per day">$3,720.13<button type="button" class="pick" data-pick="t1b">Choose</button></td>
+        <td class="amt" data-l="+ Park Hopper">$4,279.28<div class="note">add-on $559.15</div><button type="button" class="pick" data-pick="t1h">Choose</button></td>
+        <td class="amt" data-l="+ Park Hopper Plus">$4,372.46<div class="note">add-on $652.33</div><button type="button" class="pick" data-pick="t1p">Choose</button></td></tr>
     </tbody></table></div>
     <details class="more"><summary>What is Park Hopper?</summary><div class="rich"><strong>🏰✨ What is Park Hopper?</strong>
 <p>Park Hopper is a ticket add-on that lets you visit multiple Disney theme parks in a single day—instead of being limited to just one.</p>
@@ -560,7 +579,7 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
     <div class="extras">
       <div class="extra">
       <img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/disney-quick-service-dining-plan.webp" alt="">
-      <div class="pad"><h3>Disney Quick-Service Dining Plan</h3><div class="big">$1,439.85</div><div class="note">For your party, 6 nights</div>
+      <div class="pad"><h3>Disney Quick-Service Dining Plan</h3><div class="big">$1,439.85</div><div class="note">For your party, 6 nights</div><button type="button" class="pick" data-pick="qsdp">Choose</button>
       <details class="more"><summary>What’s included</summary><div class="rich"><strong>🍔✨ What is Disney Quick Service Dining Plan?</strong>
 <p>The Disney Quick Service Dining Plan is a prepaid meal package that covers your quick service meals and snacks throughout your Walt Disney World vacation—so you can enjoy dining without worrying about the bill each time.</p>
 <p><strong>What's Included Per Person, Per Night of Stay:</strong></p>
@@ -605,7 +624,7 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
 <p><em>Hungry yet?</em> 🎆 </p></div></details></div></div>
       <div class="extra">
       <img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/disney-dining-plan.webp" alt="">
-      <div class="pad"><h3>Disney Dining Plan</h3><div class="big">$2,180.85</div><div class="note">For your party, 6 nights</div>
+      <div class="pad"><h3>Disney Dining Plan</h3><div class="big">$2,180.85</div><div class="note">For your party, 6 nights</div><button type="button" class="pick" data-pick="ddp">Choose</button>
       <details class="more"><summary>What’s included</summary><div class="rich"><p><strong>🍽️✨ What is the Disney Dining Plan?</strong></p>
 <p>The Disney Dining Plan is a prepaid meal package that covers a mix of table service and quick service meals throughout your Walt Disney World vacation—giving you the flexibility to enjoy both sit-down restaurants and grab-and-go dining without opening your wallet at every meal.</p>
 <p><strong>What's Included Per Person, Per Night of Stay:</strong></p>
@@ -668,7 +687,7 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
 <p><em>Ready to feast?</em> 🎆</p></div></details></div></div>
       <div class="extra">
       <img loading="lazy" src="https://pmtp.eliteparadiseplanners.com/disney-template/img/memory-maker.webp" alt="">
-      <div class="pad"><h3>Memory Maker</h3><div class="big">$185.00</div><div class="note">One price for your whole party’s photos</div>
+      <div class="pad"><h3>Memory Maker</h3><div class="big">$185.00</div><div class="note">One price for your whole party’s photos</div><button type="button" class="pick" data-pick="mm">Choose</button>
       <details class="more"><summary>What’s included</summary><div class="rich"><p><strong>📸✨ What is Disney Memory Maker?</strong></p>
 <p>Disney Memory Maker is a photo package that gives you unlimited downloads of all the professional photos and videos taken throughout your Walt Disney World vacation—so you can be IN the pictures instead of always behind the camera.</p>
 <p><strong>What's Included:</strong></p>
@@ -726,10 +745,10 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
       <input type="hidden" name="access_key" value="ced96003-920e-4a4f-a771-d91bcac0b2ef">
       <input type="hidden" name="subject" value="Disney quote request — Dariann">
       <input type="hidden" name="from_name" value="Disney World quote">
-      <fieldset><legend>Resort &amp; room</legend><label class="opt"><input type="radio" name="room" value="Disney's All-Star Music Resort — Family Suite (sleeps 6)" data-p="3575.26" checked><span>Disney's All-Star Music Resort — Family Suite (sleeps 6)</span><b>$3,575.26</b></label><label class="opt"><input type="radio" name="room" value="Disney's Port Orleans – Riverside — Standard Location 5th Sleeper (Alligator Bayou)" data-p="3075.85" ><span>Disney's Port Orleans – Riverside — Standard Location 5th Sleeper (Alligator Bayou)</span><b>$3,075.85</b></label><label class="opt"><input type="radio" name="room" value="Disney's Caribbean Beach Resort — Standard Location (5th Sleeper, 2 queens + child pull-down)" data-p="2826.15" ><span>Disney's Caribbean Beach Resort — Standard Location (5th Sleeper, 2 queens + child pull-down)</span><b>$2,826.15</b></label><label class="opt"><input type="radio" name="room" value="Disney's Contemporary Resort — Garden Wing Resort View (2 queens + day bed, sleeps 5)" data-p="5791.91" ><span>Disney's Contemporary Resort — Garden Wing Resort View (2 queens + day bed, sleeps 5)</span><b>$5,791.91</b></label><label class="opt"><input type="radio" name="room" value="Disney's Art of Animation Resort — Family Suite (sleeps 6)" data-p="4444.66" ><span>Disney's Art of Animation Resort — Family Suite (sleeps 6)</span><b>$4,444.66</b></label><label class="opt"><input type="radio" name="room" value="Disney's Wilderness Lodge — Deluxe Room - Club Level Access (2 queens + queen sleeper sofa, sleeps 6)" data-p="10793.85" ><span>Disney's Wilderness Lodge — Deluxe Room - Club Level Access (2 queens + queen sleeper sofa, sleeps 6)</span><b>$10,793.85</b></label><label class="opt"><input type="radio" name="room" value="Disney's Animal Kingdom Lodge — 2 Standard Rooms – Resort View (2 Queens each)" data-p="9005.09" ><span>Disney's Animal Kingdom Lodge — 2 Standard Rooms – Resort View (2 Queens each)</span><b>$9,005.09</b></label></fieldset>
-      <fieldset><legend>Park tickets</legend><label class="opt"><input type="radio" name="tickets" value="5-Day Park Tickets — Base (1 park per day)" data-p="4012.81" checked><span>5-Day Park Tickets — Base (1 park per day)</span><b>$4,012.81</b></label><label class="opt"><input type="radio" name="tickets" value="5-Day Park Tickets + Park Hopper" data-p="4571.94" ><span>5-Day Park Tickets + Park Hopper</span><b>$4,571.94</b></label><label class="opt"><input type="radio" name="tickets" value="5-Day Park Tickets + Park Hopper Plus" data-p="4665.14" ><span>5-Day Park Tickets + Park Hopper Plus</span><b>$4,665.14</b></label><label class="opt"><input type="radio" name="tickets" value="4-Day Park Tickets — Base (1 park per day)" data-p="3720.13" ><span>4-Day Park Tickets — Base (1 park per day)</span><b>$3,720.13</b></label><label class="opt"><input type="radio" name="tickets" value="4-Day Park Tickets + Park Hopper" data-p="4279.28" ><span>4-Day Park Tickets + Park Hopper</span><b>$4,279.28</b></label><label class="opt"><input type="radio" name="tickets" value="4-Day Park Tickets + Park Hopper Plus" data-p="4372.46" ><span>4-Day Park Tickets + Park Hopper Plus</span><b>$4,372.46</b></label>
+      <fieldset><legend>Resort &amp; room</legend><label class="opt"><input type="radio" name="room" value="Disney's All-Star Music Resort — Family Suite (sleeps 6)" data-p="3575.26" data-id="r0_0"><span>Disney's All-Star Music Resort — Family Suite (sleeps 6)</span><b>$3,575.26</b></label><label class="opt"><input type="radio" name="room" value="Disney's Port Orleans – Riverside — Standard Location 5th Sleeper (Alligator Bayou)" data-p="3075.85" data-id="r1_0"><span>Disney's Port Orleans – Riverside — Standard Location 5th Sleeper (Alligator Bayou)</span><b>$3,075.85</b></label><label class="opt"><input type="radio" name="room" value="Disney's Caribbean Beach Resort — Standard Location (5th Sleeper, 2 queens + child pull-down)" data-p="2826.15" data-id="r2_0"><span>Disney's Caribbean Beach Resort — Standard Location (5th Sleeper, 2 queens + child pull-down)</span><b>$2,826.15</b></label><label class="opt"><input type="radio" name="room" value="Disney's Contemporary Resort — Garden Wing Resort View (2 queens + day bed, sleeps 5)" data-p="5791.91" data-id="r3_0"><span>Disney's Contemporary Resort — Garden Wing Resort View (2 queens + day bed, sleeps 5)</span><b>$5,791.91</b></label><label class="opt"><input type="radio" name="room" value="Disney's Art of Animation Resort — Family Suite (sleeps 6)" data-p="4444.66" data-id="r4_0"><span>Disney's Art of Animation Resort — Family Suite (sleeps 6)</span><b>$4,444.66</b></label><label class="opt"><input type="radio" name="room" value="Disney's Wilderness Lodge — Deluxe Room - Club Level Access (2 queens + queen sleeper sofa, sleeps 6)" data-p="10793.85" data-id="r5_0"><span>Disney's Wilderness Lodge — Deluxe Room - Club Level Access (2 queens + queen sleeper sofa, sleeps 6)</span><b>$10,793.85</b></label><label class="opt"><input type="radio" name="room" value="Disney's Animal Kingdom Lodge — Standard Room – Resort View (2 Queens) (2 rooms)" data-p="9005.09" data-id="r6_0"><span>Disney's Animal Kingdom Lodge — Standard Room – Resort View (2 Queens) (2 rooms)</span><b>$9,005.09</b></label></fieldset>
+      <fieldset><legend>Park tickets</legend><label class="opt"><input type="radio" name="tickets" value="5-Day Park Tickets — Base (1 park per day)" data-p="4012.81" data-id="t0b"><span>5-Day Park Tickets — Base (1 park per day)</span><b>$4,012.81</b></label><label class="opt"><input type="radio" name="tickets" value="5-Day Park Tickets + Park Hopper" data-p="4571.94" data-id="t0h"><span>5-Day Park Tickets + Park Hopper</span><b>$4,571.94</b></label><label class="opt"><input type="radio" name="tickets" value="5-Day Park Tickets + Park Hopper Plus" data-p="4665.14" data-id="t0p"><span>5-Day Park Tickets + Park Hopper Plus</span><b>$4,665.14</b></label><label class="opt"><input type="radio" name="tickets" value="4-Day Park Tickets — Base (1 park per day)" data-p="3720.13" data-id="t1b"><span>4-Day Park Tickets — Base (1 park per day)</span><b>$3,720.13</b></label><label class="opt"><input type="radio" name="tickets" value="4-Day Park Tickets + Park Hopper" data-p="4279.28" data-id="t1h"><span>4-Day Park Tickets + Park Hopper</span><b>$4,279.28</b></label><label class="opt"><input type="radio" name="tickets" value="4-Day Park Tickets + Park Hopper Plus" data-p="4372.46" data-id="t1p"><span>4-Day Park Tickets + Park Hopper Plus</span><b>$4,372.46</b></label>
         <label class="opt"><input type="radio" name="tickets" value="No tickets" data-p="0"><span>No tickets for now</span><b>$0.00</b></label></fieldset>
-      <fieldset><legend>Add-ons</legend><label class="opt"><input type="checkbox" name="addon_qsdp" value="Disney Quick-Service Dining Plan" data-p="1439.85"><span>Disney Quick-Service Dining Plan</span><b>$1,439.85</b></label><label class="opt"><input type="checkbox" name="addon_ddp" value="Disney Dining Plan" data-p="2180.85"><span>Disney Dining Plan</span><b>$2,180.85</b></label><label class="opt"><input type="checkbox" name="addon_mm" value="Memory Maker" data-p="185"><span>Memory Maker</span><b>$185.00</b></label></fieldset>
+      <fieldset><legend>Add-ons</legend><label class="opt"><input type="checkbox" name="addon_qsdp" value="Disney Quick-Service Dining Plan" data-p="1439.85" data-id="qsdp"><span>Disney Quick-Service Dining Plan</span><b>$1,439.85</b></label><label class="opt"><input type="checkbox" name="addon_ddp" value="Disney Dining Plan" data-p="2180.85" data-id="ddp"><span>Disney Dining Plan</span><b>$2,180.85</b></label><label class="opt"><input type="checkbox" name="addon_mm" value="Memory Maker" data-p="185" data-id="mm"><span>Memory Maker</span><b>$185.00</b></label></fieldset>
       <div class="total"><span>Estimated total</span><strong id="pkgTotal">$0.00</strong></div>
       <input type="hidden" name="estimated_total" id="pkgTotalField">
       <div class="who">
@@ -953,8 +972,9 @@ legend{font-weight:700;color:var(--teal-d);padding:0 6px}
   <p class="fine">Prices quoted December 17, 2026 from Disney’s live rates for your party and dates. Disney pricing and availability change daily and are not guaranteed until booked.</p>
 </main>
 <div class="toolbar"><button type="button" onclick="openAll();window.print()">Save as PDF</button></div>
+<div class="pkgbar" id="pkgBar" hidden><span>Your package <strong id="pkgBarTotal">$0.00</strong></span><a href="#build">Review &amp; send</a></div>
 <div class="lightbox" id="lb" onclick="this.classList.remove('on')"><img alt=""></div>
-<script type="application/json" id="pmtp-disney-data">{"client":{"name":"Dariann","email":"","phone":""},"title":"Dariann - Walt Disney World","arrive":"2027-11-29","depart":"2027-12-05","adults":"3","children":"2","childAges":"3, 6","hotels":[{"note":"","rooms":[{"roomType":"Family Suite (sleeps 6)","price":"3575.26","note":"$3,150.00 pre-tax; $595.88/night avg incl. tax"}],"resortId":"all-star-music"},{"note":"","rooms":[{"roomType":"Standard Location 5th Sleeper (Alligator Bayou)","price":"3075.85","note":"est. incl. tax; $2,710.00 pre-tax; $512.64/night avg incl. tax"}],"resortId":"port-orleans-riverside"},{"note":"","rooms":[{"roomType":"Standard Location (5th Sleeper, 2 queens + child pull-down)","price":"2826.15","note":"est. incl. tax; $2,490.00 pre-tax; $471.03/night avg incl. tax"}],"resortId":"caribbean-beach"},{"note":"","rooms":[{"roomType":"Garden Wing Resort View (2 queens + day bed, sleeps 5)","price":"5791.91","note":"est. incl. tax; $5,103.00 pre-tax; $965.32/night avg incl. tax"}],"resortId":"contemporary"},{"note":"","resortId":"art-of-animation","rooms":[{"roomType":"Family Suite (sleeps 6)","price":"4444.66","note":"est. incl. tax; $3,916.00 pre-tax; $740.78/night avg incl. tax"}]},{"note":"","resortId":"wilderness-lodge","rooms":[{"roomType":"Deluxe Room - Club Level Access (2 queens + queen sleeper sofa, sleeps 6)","price":"10793.85","note":"est. incl. tax; $9,510.00 pre-tax; $1,798.98/night avg incl. tax; Club Level (only room fitting 5 available — Boulder Ridge & Copper Creek Villas unavailable)"}]},{"note":"","resortId":"animal-kingdom-lodge","rooms":[{"roomType":"2 Standard Rooms – Resort View (2 Queens each)","price":"9005.09","note":"2 standard rooms (connecting/adjoining request, 2 queens each), est. incl. tax ($7,934.00 pre-tax; $1,500.85/night avg for both rooms). 2 Savanna View rooms also available for ~$12,219.41 incl. tax."}]}],"tickets":[{"days":"5","base":"4012.81","hopper":"559.13","hopperPlus":"652.33","note":"Valid any 5 days Nov 29–Dec 6, 2027 (3 adults + 2 kids ages 3 & 6, incl. tax). Package tickets ~$9 more."},{"days":"4","base":"3720.13","hopper":"559.15","hopperPlus":"652.33","note":"Valid any 4 days Nov 29–Dec 5, 2027 (Hopper Plus through Dec 6, 2027) (3 adults + 2 kids ages 3 & 6, incl. tax)."}],"dining":{"qsdp":{"on":true,"adultNight":"","childNight":"","total":"1439.85"},"ddp":{"on":true,"adultNight":"","childNight":"","total":"2180.85"}},"memoryMaker":{"on":true,"price":"185"},"personalNote":"Live Walt Disney World rates checked Dec 17, 2026 for Nov 29–Dec 5, 2027 (3 adults, kids ages 3 & 6). No public Disney promos have been released for Nov–Dec 2027 yet — if Disney drops a discount later, we can apply it to your booking! Packages require a $200 deposit with final payment due Oct 30, 2027 (free cancellation 30+ days prior). Room-only cancels free until Nov 21, 2027. Resort totals include estimated 13.5% tax (All-Star Music verified in cart).","validUntil":"","showVideos":true,"include":{"whatWeDo":true,"breakdown":true,"faqs":true},"forAgent":"Ashlyn Wallace"}</script>
+<script type="application/json" id="pmtp-disney-data">{"client":{"name":"Dariann","email":"","phone":""},"title":"Dariann - Walt Disney World","arrive":"2027-11-29","depart":"2027-12-05","adults":"3","children":"2","childAges":"3, 6","hotels":[{"note":"","roomSplit":"","rooms":[{"roomType":"Family Suite (sleeps 6)","price":"3575.26","price2":"","note":"$3,150.00 pre-tax; $595.88/night avg incl. tax"}],"resortId":"all-star-music","roomCount":1},{"note":"","roomSplit":"","rooms":[{"roomType":"Standard Location 5th Sleeper (Alligator Bayou)","price":"3075.85","price2":"","note":"est. incl. tax; $2,710.00 pre-tax; $512.64/night avg incl. tax"}],"resortId":"port-orleans-riverside","roomCount":1},{"note":"","roomSplit":"","rooms":[{"roomType":"Standard Location (5th Sleeper, 2 queens + child pull-down)","price":"2826.15","price2":"","note":"est. incl. tax; $2,490.00 pre-tax; $471.03/night avg incl. tax"}],"resortId":"caribbean-beach","roomCount":1},{"note":"","roomSplit":"","rooms":[{"roomType":"Garden Wing Resort View (2 queens + day bed, sleeps 5)","price":"5791.91","price2":"","note":"est. incl. tax; $5,103.00 pre-tax; $965.32/night avg incl. tax"}],"resortId":"contemporary","roomCount":1},{"note":"","roomSplit":"","resortId":"art-of-animation","rooms":[{"roomType":"Family Suite (sleeps 6)","price":"4444.66","price2":"","note":"est. incl. tax; $3,916.00 pre-tax; $740.78/night avg incl. tax"}],"roomCount":1},{"note":"","roomSplit":"","resortId":"wilderness-lodge","rooms":[{"roomType":"Deluxe Room - Club Level Access (2 queens + queen sleeper sofa, sleeps 6)","price":"10793.85","price2":"","note":"est. incl. tax; $9,510.00 pre-tax; $1,798.98/night avg incl. tax; Club Level (only room fitting 5 available — Boulder Ridge & Copper Creek Villas unavailable)"}],"roomCount":1},{"note":"","roomSplit":"Room 1: 2 adults, 1 child (age 6) · Room 2: 1 adult, 1 child (age 3)","resortId":"animal-kingdom-lodge","rooms":[{"roomType":"Standard Room – Resort View (2 Queens)","price":"4502.54","price2":"4502.55","note":"2 rooms total $9,005.09 incl. tax ($7,934.00 pre-tax; $1,500.85/night avg for both rooms); connecting/adjoining request. 2 Savanna View rooms ~$12,219.41 incl. tax."}],"roomCount":2}],"tickets":[{"days":"5","base":"4012.81","hopper":"559.13","hopperPlus":"652.33","note":"Valid any 5 days Nov 29–Dec 6, 2027 (3 adults + 2 kids ages 3 & 6, incl. tax). Package tickets ~$9 more."},{"days":"4","base":"3720.13","hopper":"559.15","hopperPlus":"652.33","note":"Valid any 4 days Nov 29–Dec 5, 2027 (Hopper Plus through Dec 6, 2027) (3 adults + 2 kids ages 3 & 6, incl. tax)."}],"dining":{"qsdp":{"on":true,"adultNight":"","childNight":"","total":"1439.85"},"ddp":{"on":true,"adultNight":"","childNight":"","total":"2180.85"}},"memoryMaker":{"on":true,"price":"185"},"personalNote":"Live Walt Disney World rates checked Dec 17, 2026 for Nov 29–Dec 5, 2027 (3 adults, kids ages 3 & 6). No public Disney promos have been released for Nov–Dec 2027 yet — if Disney drops a discount later, we can apply it to your booking! Packages: $200 deposit, final payment due Oct 30, 2027 (30 days out); full refund 30+ days out ($200 fee if cancelled 2–29 days out). Room-only: free cancellation until Nov 21, 2027. Resort totals include estimated 13.5% tax (All-Star Music verified in cart).","validUntil":"","showVideos":true,"include":{"whatWeDo":true,"breakdown":true,"faqs":true},"forAgent":"Ashlyn Wallace"}</script>
 <script>
 function openAll(){document.querySelectorAll('details').forEach(function(d){d.open=true})}
 window.addEventListener('beforeprint',openAll);
@@ -969,6 +989,16 @@ document.querySelectorAll('.gal img').forEach(function(i){i.addEventListener('cl
   if(f.getAttribute('action')){f.addEventListener('submit',function(e){e.preventDefault();var fd=new FormData(f);fd.append('selections',picks().join(' | '));
     var b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Sending…';
     fetch(f.action,{method:'POST',body:fd}).then(function(r){return r.json()}).then(function(){document.getElementById('pkgSent').hidden=false;b.textContent='Sent'}).catch(function(){b.disabled=false;b.textContent='Try again'});});}
+})();
+(function(){var f=document.getElementById('pkg');if(!f)return;
+  var bar=document.getElementById('pkgBar'),build=document.getElementById('build'),picked=false,buildSeen=false,io='IntersectionObserver' in window;
+  function input(b){return f.querySelector('[data-id="'+b.getAttribute('data-pick')+'"]')}
+  function sync(){document.querySelectorAll('.pick').forEach(function(b){var i=input(b);if(!i){b.hidden=true;return}var on=i.checked;b.classList.toggle('on',on);b.textContent=on?'\u2713 In my package':(i.type==='checkbox'?'Add to my package':'Choose')});
+    var t=document.getElementById('pkgTotal'),bt=document.getElementById('pkgBarTotal');if(t&&bt)bt.textContent=t.textContent}
+  function showBar(){if(!bar)return;var on=io&&picked&&!buildSeen;bar.hidden=!on;document.body.classList.toggle('hasbar',on)}
+  if(bar&&build&&io){new IntersectionObserver(function(es){buildSeen=es[0].isIntersecting;showBar()}).observe(build)}
+  document.querySelectorAll('.pick').forEach(function(b){b.addEventListener('click',function(){var i=input(b);if(!i)return;i.checked=i.type==='radio'?true:!i.checked;picked=true;f.dispatchEvent(new Event('change'))})});
+  f.addEventListener('change',function(e){if(e.target&&e.target.getAttribute&&e.target.getAttribute('data-id'))picked=true;sync();showBar()});sync();
 })();
 </script>
 
